@@ -2014,3 +2014,35 @@ textarea.form-input::-webkit-resizer { display: none; }
     background:#f5c842;
     color:#000;
 }
+#programCarousel{
+    max-width:900px;
+    margin:auto;
+}
+
+#programCarousel img{
+    height:500px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.carousel-caption{
+    background:rgba(0,0,0,.55);
+    border-radius:10px;
+    padding:15px;
+}
+
+.carousel-caption h5{
+    color:#fff;
+    font-weight:600;
+}
+
+.carousel-caption p{
+    color:#fff;
+    font-size:15px;
+}
+
+.carousel-indicators button{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+}
