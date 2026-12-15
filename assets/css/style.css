@@ -2046,3 +2046,10 @@ textarea.form-input::-webkit-resizer { display: none; }
     height:10px;
     border-radius:50%;
 }
+
+.about-text p {
+    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-indent: 0;
+}
